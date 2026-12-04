@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "provider": "geforce-now",
-  "updatedAt": "2026-12-03T12:23:02.725Z",
+  "updatedAt": "2026-12-04T18:50:07.246Z",
   "source": "https://www.nvidia.com/en-us/geforce-now/games/",
   "games": [
     {
@@ -4469,6 +4469,21 @@
       }
     },
     {
+      "title": "Apple Crumble",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "Approximately Up",
       "aliases": [],
       "platforms": [
@@ -6538,6 +6553,21 @@
     },
     {
       "title": "AUTARKIS",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "Autobahn Police Simulator 4",
       "aliases": [],
       "platforms": [
         "pc"
@@ -16597,6 +16627,21 @@
       }
     },
     {
+      "title": "Cranked",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "Crash Bandicoot™ 4: It's About Time",
       "aliases": [],
       "platforms": [
@@ -21227,6 +21272,21 @@
       }
     },
     {
+      "title": "Dirt Town",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "Dirty Bomb®",
       "aliases": [],
       "platforms": [
@@ -23264,6 +23324,20 @@
         "pc"
       ],
       "stores": [],
+      "status": "available",
+      "metadata": {
+        "playType": "READY_TO_PLAY"
+      }
+    },
+    {
+      "title": "Dumpster Gang",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
       "status": "available",
       "metadata": {
         "playType": "READY_TO_PLAY"
@@ -35203,7 +35277,8 @@
         "pc"
       ],
       "stores": [
-        "STEAM"
+        "STEAM",
+        "XBOX"
       ],
       "status": "available",
       "metadata": {
@@ -37494,6 +37569,21 @@
       "status": "available",
       "metadata": {
         "playType": "READY_TO_PLAY"
+      }
+    },
+    {
+      "title": "HUNGER",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "READY_TO_PLAY",
+        "minimumMembershipTier": "Premium"
       }
     },
     {
@@ -52863,6 +52953,21 @@
       }
     },
     {
+      "title": "One Million Coins",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "One More Donut",
       "aliases": [],
       "platforms": [
@@ -60154,6 +60259,36 @@
       }
     },
     {
+      "title": "Rayman Legends Retold",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "UPLAY",
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "READY_TO_PLAY"
+      }
+    },
+    {
+      "title": "Rayman Origins Enhanced Edition",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "UPLAY",
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "READY_TO_PLAY"
+      }
+    },
+    {
       "title": "Rayman Raving Rabbids™",
       "aliases": [],
       "platforms": [
@@ -63348,6 +63483,21 @@
     },
     {
       "title": "Rosalie",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "Rosalie Demo",
       "aliases": [],
       "platforms": [
         "pc"
@@ -67062,6 +67212,21 @@
       }
     },
     {
+      "title": "Shunt & Haul: Rail Logistics",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "SHUTEN ORDER",
       "aliases": [],
       "platforms": [
@@ -69269,6 +69434,21 @@
     },
     {
       "title": "Sombie Demo",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "SOMBRAS: negative frames",
       "aliases": [],
       "platforms": [
         "pc"
@@ -80813,7 +80993,8 @@
       ],
       "stores": [
         "EPIC",
-        "STEAM"
+        "STEAM",
+        "XBOX"
       ],
       "status": "available",
       "metadata": {
@@ -82587,6 +82768,20 @@
     },
     {
       "title": "Thief: Deadly Shadows",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "READY_TO_PLAY"
+      }
+    },
+    {
+      "title": "Thief: The Dark Project Remastered",
       "aliases": [],
       "platforms": [
         "pc"
