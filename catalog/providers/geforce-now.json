@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "provider": "geforce-now",
-  "updatedAt": "2026-12-08T21:49:42.746Z",
+  "updatedAt": "2026-12-10T00:40:55.071Z",
   "source": "https://www.nvidia.com/en-us/geforce-now/games/",
   "games": [
     {
@@ -2642,6 +2642,21 @@
     },
     {
       "title": "Airline Tycoon Deluxe",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "Airport Baggage Simulator",
       "aliases": [],
       "platforms": [
         "pc"
@@ -16748,6 +16763,21 @@
       }
     },
     {
+      "title": "Crash Time - Undercover",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "Crashlands",
       "aliases": [],
       "platforms": [
@@ -24086,7 +24116,7 @@
       }
     },
     {
-      "title": "Dying Light: The Beast Restored Land",
+      "title": "Dying Light: The Beast",
       "aliases": [],
       "platforms": [
         "pc"
@@ -24541,6 +24571,21 @@
     },
     {
       "title": "Ecstatica II",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "Edenfall: Legacy of the First Wardens",
       "aliases": [],
       "platforms": [
         "pc"
@@ -34025,6 +34070,21 @@
       }
     },
     {
+      "title": "Guns of Eschaton",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "READY_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "Guns of Eschaton Demo",
       "aliases": [],
       "platforms": [
@@ -38018,6 +38078,21 @@
     },
     {
       "title": "HyperParasite",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "HYPERyuki: Snowboard Syndicate Demo",
       "aliases": [],
       "platforms": [
         "pc"
@@ -62650,6 +62725,21 @@
       }
     },
     {
+      "title": "Rise of the Merchants",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "Rise of the Tomb Raider™",
       "aliases": [],
       "platforms": [
@@ -67062,6 +67152,21 @@
       }
     },
     {
+      "title": "Shop Simulator: Supermarket",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "Shop Tycoon Demo",
       "aliases": [],
       "platforms": [
@@ -70591,6 +70696,21 @@
     },
     {
       "title": "SpaceSlog",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "Spartacus Blood Arena",
       "aliases": [],
       "platforms": [
         "pc"
@@ -82755,6 +82875,21 @@
       }
     },
     {
+      "title": "Theatre of War: Rearmed",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "theHunter: Call of the Wild™",
       "aliases": [],
       "platforms": [
@@ -85061,20 +85196,6 @@
       "metadata": {
         "playType": "INSTALL_TO_PLAY",
         "minimumMembershipTier": "Premium"
-      }
-    },
-    {
-      "title": "Tower of Fantasy",
-      "aliases": [],
-      "platforms": [
-        "pc"
-      ],
-      "stores": [
-        "STEAM"
-      ],
-      "status": "available",
-      "metadata": {
-        "playType": "READY_TO_PLAY"
       }
     },
     {
@@ -88476,6 +88597,21 @@
     },
     {
       "title": "Vanguard's Descent Demo",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "Varthos - Heir to the Throne",
       "aliases": [],
       "platforms": [
         "pc"
@@ -92578,6 +92714,21 @@
       "status": "available",
       "metadata": {
         "playType": "READY_TO_PLAY"
+      }
+    },
+    {
+      "title": "World Racing 2 - Champion Edition",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
       }
     },
     {
