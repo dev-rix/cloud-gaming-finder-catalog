@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "provider": "geforce-now",
-  "updatedAt": "2026-12-11T03:07:56.726Z",
+  "updatedAt": "2026-12-12T03:06:39.152Z",
   "source": "https://www.nvidia.com/en-us/geforce-now/games/",
   "games": [
     {
@@ -22204,6 +22204,21 @@
       }
     },
     {
+      "title": "Don't Be Afraid 2 Demo",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "Don't Die, Collect Loot",
       "aliases": [],
       "platforms": [
@@ -27223,7 +27238,7 @@
       }
     },
     {
-      "title": "EXODUS™ Demo",
+      "title": "EXODUS Demo",
       "aliases": [],
       "platforms": [
         "pc"
@@ -39575,6 +39590,21 @@
     },
     {
       "title": "Ironsmith Medieval Simulator",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "IRONWAKE Demo",
       "aliases": [],
       "platforms": [
         "pc"
@@ -59438,6 +59468,21 @@
     },
     {
       "title": "Puzzling Wild IQ Test",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "PYR",
       "aliases": [],
       "platforms": [
         "pc"
