@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "provider": "geforce-now",
-  "updatedAt": "2026-12-13T01:53:34.008Z",
+  "updatedAt": "2026-12-15T07:26:19.853Z",
   "source": "https://www.nvidia.com/en-us/geforce-now/games/",
   "games": [
     {
@@ -9092,6 +9092,20 @@
       "metadata": {
         "playType": "INSTALL_TO_PLAY",
         "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "BioShock™",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "READY_TO_PLAY"
       }
     },
     {
@@ -26174,6 +26188,21 @@
       }
     },
     {
+      "title": "Escape from Playtime",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "ESCAPE Protocol: Online (Demo)",
       "aliases": [],
       "platforms": [
@@ -29094,6 +29123,21 @@
       }
     },
     {
+      "title": "Fire and Water: Spirits of the Forest",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "Fire Commander",
       "aliases": [],
       "platforms": [
@@ -30711,6 +30755,21 @@
     },
     {
       "title": "Frog Detective 3: Corruption at Cowboy County",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "Froggy Tidy Up",
       "aliases": [],
       "platforms": [
         "pc"
@@ -32783,6 +32842,21 @@
       }
     },
     {
+      "title": "Golf 5 MAX",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "Golf Club Nostalgia",
       "aliases": [],
       "platforms": [
@@ -33054,6 +33128,21 @@
     },
     {
       "title": "GORN 2",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "Gospodar's Tales",
       "aliases": [],
       "platforms": [
         "pc"
@@ -37119,6 +37208,21 @@
       }
     },
     {
+      "title": "Homicidy",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "Honey, I Joined a Cult",
       "aliases": [],
       "platforms": [
@@ -41016,6 +41120,21 @@
       "status": "available",
       "metadata": {
         "playType": "READY_TO_PLAY"
+      }
+    },
+    {
+      "title": "KharkivVision 2035 Demo",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
       }
     },
     {
@@ -47042,6 +47161,21 @@
       }
     },
     {
+      "title": "Meltdown Crew",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "Melty Blood Actress Again Current Code",
       "aliases": [],
       "platforms": [
@@ -49249,6 +49383,21 @@
     },
     {
       "title": "Moss: The Forgotten Relic",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "Mossback",
       "aliases": [],
       "platforms": [
         "pc"
@@ -57741,6 +57890,21 @@
       }
     },
     {
+      "title": "Poppy Playtime",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "Porcunipine",
       "aliases": [],
       "platforms": [
@@ -63710,6 +63874,21 @@
     },
     {
       "title": "Röki",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "Roll for Order: Sort Every Set!",
       "aliases": [],
       "platforms": [
         "pc"
@@ -94871,6 +95050,21 @@
     },
     {
       "title": "ZIC: Survival",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "Zifir: Cards of the Depths",
       "aliases": [],
       "platforms": [
         "pc"
