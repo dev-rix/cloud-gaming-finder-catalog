@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "provider": "geforce-now",
-  "updatedAt": "2026-12-15T07:26:19.853Z",
+  "updatedAt": "2026-12-16T04:41:52.177Z",
   "source": "https://www.nvidia.com/en-us/geforce-now/games/",
   "games": [
     {
@@ -17402,6 +17402,21 @@
       }
     },
     {
+      "title": "CrossPieces Arena",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "Crow Country",
       "aliases": [],
       "platforms": [
@@ -19096,6 +19111,21 @@
     },
     {
       "title": "DE-EXIT - Eternal Matters",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "Dead 4 Now: Bio-Weapon Simulator",
       "aliases": [],
       "platforms": [
         "pc"
@@ -29970,6 +30000,21 @@
     },
     {
       "title": "Forager",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "Forbidden Solitaire",
       "aliases": [],
       "platforms": [
         "pc"
@@ -46661,6 +46706,21 @@
     },
     {
       "title": "MAZEBOUND: Hunt, Gather, Run!",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "Me vs. You",
       "aliases": [],
       "platforms": [
         "pc"
@@ -64696,6 +64756,21 @@
       }
     },
     {
+      "title": "Sacre Bleu",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "Sacred 2 Gold",
       "aliases": [],
       "platforms": [
@@ -65065,6 +65140,20 @@
       "metadata": {
         "playType": "READY_TO_PLAY",
         "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "Sandcastle",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "READY_TO_PLAY"
       }
     },
     {
@@ -67347,6 +67436,21 @@
     },
     {
       "title": "Shields of Loyalty",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "Shift At Midnight",
       "aliases": [],
       "platforms": [
         "pc"
@@ -92649,6 +92753,21 @@
     },
     {
       "title": "Wolf's Gang",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "Wolfbane Demo",
       "aliases": [],
       "platforms": [
         "pc"
