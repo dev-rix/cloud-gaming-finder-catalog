@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "provider": "geforce-now",
-  "updatedAt": "2026-12-16T19:50:57.542Z",
+  "updatedAt": "2026-12-17T16:21:10.303Z",
   "source": "https://www.nvidia.com/en-us/geforce-now/games/",
   "games": [
     {
@@ -6627,6 +6627,21 @@
       }
     },
     {
+      "title": "Auto Supply Simulator",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "Autobahn Police Simulator 4",
       "aliases": [],
       "platforms": [
@@ -12210,6 +12225,21 @@
       "status": "available",
       "metadata": {
         "playType": "READY_TO_PLAY"
+      }
+    },
+    {
+      "title": "Calm Bricks Demo",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
       }
     },
     {
@@ -59587,6 +59617,18 @@
       }
     },
     {
+      "title": "Punishing: Gray Raven",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [],
+      "status": "available",
+      "metadata": {
+        "playType": "READY_TO_PLAY"
+      }
+    },
+    {
       "title": "Pure Chess Grandmaster Edition",
       "aliases": [],
       "platforms": [
@@ -68654,6 +68696,21 @@
       }
     },
     {
+      "title": "Sir, We Have an Orc Problem",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "Skábma™ - Snowfall",
       "aliases": [],
       "platforms": [
@@ -76739,6 +76796,21 @@
     },
     {
       "title": "SYNTHETIK 2",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "System Arrival",
       "aliases": [],
       "platforms": [
         "pc"
