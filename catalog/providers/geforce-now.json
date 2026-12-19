@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "provider": "geforce-now",
-  "updatedAt": "2026-12-18T16:06:45.833Z",
+  "updatedAt": "2026-12-19T15:24:38.692Z",
   "source": "https://www.nvidia.com/en-us/geforce-now/games/",
   "games": [
     {
@@ -47367,6 +47367,21 @@
       }
     },
     {
+      "title": "Melt Antarctica Demo",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "Meltdown Crew",
       "aliases": [],
       "platforms": [
@@ -57774,6 +57789,7 @@
         "pc"
       ],
       "stores": [
+        "EPIC",
         "STEAM"
       ],
       "status": "available",
