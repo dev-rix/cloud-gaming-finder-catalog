@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
-  "catalogVersion": "2026.12.23.1",
-  "updatedAt": "2026-12-23T17:11:26.956Z",
+  "catalogVersion": "2026.12.24.1",
+  "updatedAt": "2026-12-24T17:21:50.285Z",
   "providers": [
     {
       "id": "geforce-now",
