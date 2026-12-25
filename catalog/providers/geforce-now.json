@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "provider": "geforce-now",
-  "updatedAt": "2026-12-24T17:21:50.285Z",
+  "updatedAt": "2026-12-25T17:08:00.369Z",
   "source": "https://www.nvidia.com/en-us/geforce-now/games/",
   "games": [
     {
@@ -29209,6 +29209,20 @@
       }
     },
     {
+      "title": "Find The Needle",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "READY_TO_PLAY"
+      }
+    },
+    {
       "title": "Finding Teddy",
       "aliases": [],
       "platforms": [
@@ -29221,20 +29235,6 @@
       "metadata": {
         "playType": "INSTALL_TO_PLAY",
         "minimumMembershipTier": "Premium"
-      }
-    },
-    {
-      "title": "Fine the Needle",
-      "aliases": [],
-      "platforms": [
-        "pc"
-      ],
-      "stores": [
-        "STEAM"
-      ],
-      "status": "available",
-      "metadata": {
-        "playType": "READY_TO_PLAY"
       }
     },
     {
