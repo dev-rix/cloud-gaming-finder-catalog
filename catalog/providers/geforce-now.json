@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "provider": "geforce-now",
-  "updatedAt": "2026-12-27T16:51:22.905Z",
+  "updatedAt": "2026-12-28T20:40:25.255Z",
   "source": "https://www.nvidia.com/en-us/geforce-now/games/",
   "games": [
     {
@@ -10014,6 +10014,21 @@
       }
     },
     {
+      "title": "Blood Rails",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "Blood Rails Demo",
       "aliases": [],
       "platforms": [
@@ -14377,6 +14392,21 @@
     },
     {
       "title": "CielChan: Anime Desktop AI Companion",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "Cinderia",
       "aliases": [],
       "platforms": [
         "pc"
@@ -43220,6 +43250,36 @@
       }
     },
     {
+      "title": "Lawgivers",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "Lawgivers II",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "Lawn Mowing Simulator",
       "aliases": [],
       "platforms": [
@@ -45368,6 +45428,21 @@
     },
     {
       "title": "Lucy Dreaming",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "Ludus Magnatus: Gladiator Manager Simulator",
       "aliases": [],
       "platforms": [
         "pc"
@@ -54453,6 +54528,21 @@
       }
     },
     {
+      "title": "Ore Bastards Demo",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "Orgynizer",
       "aliases": [],
       "platforms": [
@@ -54822,6 +54912,21 @@
     },
     {
       "title": "Outbreak The Fedora Files: What Lydia Knows",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
+      "title": "Outbreak Vengeance",
       "aliases": [],
       "platforms": [
         "pc"
@@ -79712,6 +79817,21 @@
       }
     },
     {
+      "title": "The Death Game Report",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "The Detectorist Guild Demo",
       "aliases": [],
       "platforms": [
@@ -84354,6 +84474,21 @@
       }
     },
     {
+      "title": "Through the Varnish",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
+      }
+    },
+    {
       "title": "Thunder Wolves",
       "aliases": [],
       "platforms": [
@@ -88039,6 +88174,21 @@
       "status": "available",
       "metadata": {
         "playType": "READY_TO_PLAY"
+      }
+    },
+    {
+      "title": "Two & Two: Agents Demo",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "INSTALL_TO_PLAY",
+        "minimumMembershipTier": "Premium"
       }
     },
     {
@@ -96038,7 +96188,7 @@
       }
     },
     {
-      "title": "タイピングで��を伝えよ",
+      "title": "タイピングで愛を伝えよ",
       "aliases": [],
       "platforms": [
         "pc"
