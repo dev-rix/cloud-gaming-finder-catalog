@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1",
   "provider": "geforce-now",
-  "updatedAt": "2026-12-30T20:41:33.297Z",
+  "updatedAt": "2026-12-31T17:45:46.873Z",
   "source": "https://www.nvidia.com/en-us/geforce-now/games/",
   "games": [
     {
@@ -28689,6 +28689,20 @@
       }
     },
     {
+      "title": "Farmer's Dynasty 2",
+      "aliases": [],
+      "platforms": [
+        "pc"
+      ],
+      "stores": [
+        "STEAM"
+      ],
+      "status": "available",
+      "metadata": {
+        "playType": "READY_TO_PLAY"
+      }
+    },
+    {
       "title": "Farmer's Father: Save the Innocence",
       "aliases": [],
       "platforms": [
@@ -29324,8 +29338,7 @@
       ],
       "status": "available",
       "metadata": {
-        "playType": "INSTALL_TO_PLAY",
-        "minimumMembershipTier": "Premium"
+        "playType": "READY_TO_PLAY"
       }
     },
     {
@@ -36489,8 +36502,7 @@
       ],
       "status": "available",
       "metadata": {
-        "playType": "INSTALL_TO_PLAY",
-        "minimumMembershipTier": "Premium"
+        "playType": "READY_TO_PLAY"
       }
     },
     {
@@ -57035,6 +57047,7 @@
         "pc"
       ],
       "stores": [
+        "GOG",
         "STEAM"
       ],
       "status": "available",
@@ -62381,8 +62394,7 @@
       ],
       "status": "available",
       "metadata": {
-        "playType": "INSTALL_TO_PLAY",
-        "minimumMembershipTier": "Premium"
+        "playType": "READY_TO_PLAY"
       }
     },
     {
@@ -66631,6 +66643,7 @@
         "pc"
       ],
       "stores": [
+        "EPIC",
         "STEAM",
         "XBOX"
       ],
@@ -83367,6 +83380,7 @@
         "pc"
       ],
       "stores": [
+        "EPIC",
         "STEAM"
       ],
       "status": "available",
